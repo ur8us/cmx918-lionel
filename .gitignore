@@ -1,0 +1,6 @@
+/Gerbers/
+/kicad-board-backups/
+*.kicad_prl
+*.kicad_prl1
+*.bak
+*.lck
