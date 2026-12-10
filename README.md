@@ -1,6 +1,6 @@
 # Lionel CMX918 receiver board
 
-Lionel is a compact CMX918 receiver plug-in board for the [Waveshare RP2350-Touch-LCD-3.49](https://www.waveshare.com/wiki/RP2350-Touch-LCD-3.49). Paired with the RP2350B display module and [Astra918 firmware](https://github.com/ur8us/astra918sdr), it forms an SDR receiver with USB I/Q and CAT interfaces.
+Lionel is a compact CMX918 receiver plug-in board for the [Waveshare RP2350-Touch-LCD-3.49](https://www.waveshare.com/wiki/RP2350-Touch-LCD-3.49). Together, the board and RP2350B display module form a receive-only SDR that can run either of the firmware options below.
 
 The Astra918 firmware specifies a receive tuning range of 70 kHz to 130 MHz, subject to hardware qualification. The Lionel configuration uses an external 38.4 MHz TCXO. Transmission is disabled in this configuration: the CMX918 LDIV input, RF outputs, PTT and TX LED are not connected.
 
@@ -14,7 +14,7 @@ The Astra918 firmware specifies a receive tuning range of 70 kHz to 130 MHz, sub
 
 ## Connections
 
-The Lionel firmware uses these RP2350 GPIOs:
+The Lionel board connects to these RP2350 GPIOs:
 
 | Signal | RP2350 GPIO |
 | --- | --- |
@@ -29,7 +29,14 @@ See the [Lionel wiring table and project discussion](https://www.eevblog.com/for
 
 ## Firmware
 
-In the [Astra918 firmware repository](https://github.com/ur8us/astra918sdr), build the Lionel image with:
+- **Astra918** runs in USB-connected mode only. A host computer uses the receiver's USB I/Q and CAT interfaces. [Astra918 firmware on GitHub](https://github.com/ur8us/astra918sdr)
+- **Lionel firmware** supports standalone operation using the LCD and touch controls. It includes built-in signal decoders such as FT8, DMR, and FM RDS. [Lionel firmware on GitHub](https://github.com/ur8us/lionel-firmware)
+
+See the receiver in action in the [Astra918 SDR YouTube playlist](https://www.youtube.com/playlist?list=PLYXwTpL7t0xE).
+
+### Building Astra918 for Lionel
+
+From the Astra918 firmware repository, run the following command to build the Lionel image.
 
 ```sh
 python3 scripts/build_firmware.py --board lionel
