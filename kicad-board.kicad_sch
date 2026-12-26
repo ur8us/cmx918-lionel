@@ -5476,6 +5476,7 @@
 		(uuid "215235c5-30ab-4978-a9f3-9f41cba9797a")
 		(property "Reference" "R11"
 			(at 185.42 124.46 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5487,6 +5488,7 @@
 		)
 		(property "Value" "27R"
 			(at 194.564 124.46 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
