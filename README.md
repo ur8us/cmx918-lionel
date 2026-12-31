@@ -1,5 +1,9 @@
 # Lionel CMX918 receiver board
 
+<p align="center">
+  <img src="images/lionel-transparent.png" alt="Lionel SDR receiver with its antenna and touchscreen display" width="520">
+</p>
+
 Lionel is a compact CMX918 receiver plug-in board for the [Waveshare RP2350-Touch-LCD-3.49](https://www.waveshare.com/wiki/RP2350-Touch-LCD-3.49). Together, the board and RP2350B display module form a receive-only SDR that can run either of the firmware options below.
 
 See the receiver in action in the [Astra918 SDR YouTube playlist](https://www.youtube.com/playlist?list=PLYXwTpL7t0xE).
